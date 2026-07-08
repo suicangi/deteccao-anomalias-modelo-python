@@ -1,0 +1,1 @@
+# deteccao-anomalias-modelo-python
